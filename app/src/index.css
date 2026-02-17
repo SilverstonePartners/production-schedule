@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* Gantt grid scrolling and layout */
+.gantt-container {
+  overflow: auto;
+  max-height: calc(100vh - 12rem);
+}
+
+.gantt-grid {
+  display: grid;
+  position: relative;
+}
+
+/* Sticky first column (stage names) */
+.gantt-stage-cell {
+  position: sticky;
+  left: 0;
+  z-index: 20;
+  background-color: white;
+}
+
+/* Sticky header row (months) */
+.gantt-header-cell {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: white;
+}
+
+/* Corner cell: sticky in both directions */
+.gantt-corner-cell {
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 30;
+  background-color: white;
+}
+
+/* Phase group header row */
+.gantt-phase-header {
+  position: sticky;
+  left: 0;
+  z-index: 20;
+  background-color: #f1f5f9;
+}
+
+/* Smooth scroll behavior */
+.gantt-container::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.gantt-container::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.gantt-container::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+.gantt-container::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
