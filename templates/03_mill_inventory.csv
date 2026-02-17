@@ -1,0 +1,7 @@
+mill_id,name,sf,rate_sf_year,rate_sf_month,campus_phase,status,notes
+ML-1,Construction Mill 1,8000,48.00,4.00,Phase 1,Active,Full woodworking and metal shop
+ML-2,Construction Mill 2,8000,48.00,4.00,Phase 1,Active,Full woodworking and metal shop
+ML-3,Construction Mill 3,6000,48.00,4.00,Phase 1,Active,Secondary shop space
+ML-4,Paint and Scenic Shop,6000,48.00,4.00,Phase 1,Active,Paint / scenic / backdrop
+ML-5,Construction Mill 4,8000,48.00,4.00,Phase 2,Online Jul,Full woodworking and metal shop
+ML-6,Construction Mill 5,6000,48.00,4.00,Phase 2,Online Jul,Secondary shop space

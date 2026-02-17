@@ -1,0 +1,24 @@
+stage_id,name,campus_phase,sf,rate_sf_year,rate_sf_month,status,notes
+S01,Stage 1,Phase 1,18000,140.00,11.67,Active,Large format
+S02,Stage 2,Phase 1,18000,140.00,11.67,Active,Large format
+S03,Stage 3,Phase 1,18000,140.00,11.67,Active,Large format
+S04,Stage 4,Phase 1,18000,140.00,11.67,Active,Large format
+S05,Stage 5,Phase 1,16000,140.00,11.67,Active,Standard
+S06,Stage 6,Phase 1,16000,140.00,11.67,Active,Standard
+S07,Stage 7,Phase 1,16000,140.00,11.67,Active,Standard
+S08,Stage 8,Phase 1,16000,140.00,11.67,Active,Standard
+S09,Stage 9,Phase 1,15000,140.00,11.67,Active,Standard
+S10,Stage 10,Phase 1,15000,140.00,11.67,Active,Standard
+S11,Stage 11,Phase 1,15000,140.00,11.67,Active,Standard
+S12,Stage 12,Phase 1,15000,140.00,11.67,Active,Standard
+S13,Stage 13,Phase 2,18000,140.00,11.67,Online Jul,Large format
+S14,Stage 14,Phase 2,18000,140.00,11.67,Online Jul,Large format
+S15,Stage 15,Phase 2,16000,140.00,11.67,Online Jul,Standard
+S16,Stage 16,Phase 2,16000,140.00,11.67,Online Jul,Standard
+S17,Stage 17,Phase 2,16000,140.00,11.67,Online Jul,Standard
+S18,Stage 18,Phase 2,16000,140.00,11.67,Online Jul,Standard
+S19,Stage 19,Phase 2,15000,140.00,11.67,Online Jul,Standard
+S20,Stage 20,Phase 2,15000,140.00,11.67,Online Jul,Standard
+S21,Stage 21,Phase 2,15000,140.00,11.67,Online Jul,Standard
+S22,Stage 22,Phase 2,15000,140.00,11.67,Online Jul,Standard
+S23,Stage 23,Phase 2,15000,140.00,11.67,Online Jul,Standard

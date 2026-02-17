@@ -1,0 +1,12 @@
+service_id,service_name,unit,rate_per_unit,typical_qty_feature_large,typical_qty_1hr_episodic,typical_qty_half_hour,typical_qty_unscripted,phase_applicability,notes
+ANC-01,Golf Cart Rental,cart/month,650,12,8,4,3,"PR;SH;HL;ST",Electric carts for campus transportation
+ANC-02,Expendables (tape/gels/hardware),production/month,5000,6000,4500,2500,1500,"PR;SH",Consumable production supplies
+ANC-03,Portable HVAC,stage/month,4500,4500,4500,4500,3000,SH,Climate control supplemental units
+ANC-04,Supplemental Power / Generators,stage/month,3500,3500,3500,2500,2000,"PR;SH;ST",Portable generator rentals
+ANC-05,Utility Consumption (power/water),stage/month,6000,6000,5000,4000,3000,"PR;SH;HL;ST",Metered utility pass-through
+ANC-06,Craft Services / Catering Support,production/month,10000,10000,8000,5000,3000,SH,Commissary and catering support
+ANC-07,Heavy Equipment (cranes/forklifts),per day,1200,0,0,0,0,"PR;ST",As-needed for set construction/strike
+ANC-08,Parking / Basecamp,production/month,5000,6000,5000,3000,2000,"PR;SH;HL;ST",Reserved parking and basecamp area
+ANC-09,Dumpster / Waste Service,production/month,2000,2500,2000,1500,1000,"PR;SH;ST",Construction and production waste
+ANC-10,Internet / Telecom / Fiber,production/month,3500,3500,3000,2500,2000,"PR;SH;HL;ST;PO",Dedicated production connectivity
+ANC-11,Transportation Equipment,production/month,varies,0,0,0,0,"PR;SH;ST",See G&E/Transpo revenue stream (tracked separately)

@@ -1,0 +1,8 @@
+office_id,name,sf,rate_sf_year,rate_sf_month,campus_phase,status,notes
+OF-A,Production Office Block A,25000,80.00,6.67,Phase 1,Active,Adjacent to Stages S01-S04
+OF-B,Production Office Block B,20000,80.00,6.67,Phase 1,Active,Adjacent to Stages S05-S08
+OF-C,Production Office Block C,15000,80.00,6.67,Phase 1,Active,Adjacent to Stages S09-S12
+OF-D,Production Office Block D,20000,80.00,6.67,Phase 2,Online Jul,Adjacent to Stages S13-S16
+OF-E,Production Office Block E,15000,80.00,6.67,Phase 2,Online Jul,Adjacent to Stages S17-S20
+OF-F,Production Office Block F,10000,80.00,6.67,Phase 2,Online Jul,Adjacent to Stages S21-S23
+OF-G,Creative Office / POB,20000,80.00,6.67,Phase 1,Active,Standalone production office building

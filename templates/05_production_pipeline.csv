@@ -1,0 +1,9 @@
+production_id,name,type_code,client,episodes,budget_tier,campus_start_month,campus_end_month,stages_assigned,office_sf,mill_sf,ge_rev_per_shoot_week,deal_status,notes
+P001,Midnight Crossing,FEAT-L,Third Party Studio A,1,Large,2026-01,2026-08,"S01;S02;S03;S04",20000,6000,150000,Confirmed,Major action feature
+P002,The Nightwatch,EP1-P,Internal / In-House,18,Large,2026-01,2026-11,"S05;S06;S07",15000,6000,145000,Confirmed,Premium 1-hour drama Season 1
+P003,City Beat,EP1-N,Third Party Studio B,13,Medium,2026-02,2026-10,"S08;S09",12000,4000,100000,Confirmed,Network procedural drama
+P004,Family Rules,EP05,Third Party Studio C,13,Medium,2026-01,2026-07,S10,8000,3000,65000,Confirmed,Multi-cam comedy
+P005,Untold Stories,UNSC,Third Party Studio D,10,Small,2026-03,2026-08,S11,5000,0,35000,Confirmed,Docuseries
+P006,Steel Horizon,FEAT-M,Internal / In-House,1,Medium,2026-09,2026-12,"S01;S02;S03",18000,5000,110000,Probable,Sci-fi feature (continues into Year 2)
+P007,Harbor Lights,LTDS,Third Party Studio E,8,Large,2026-07,2026-12,"S12;S13",12000,4000,130000,Probable,Limited thriller series
+P008,Game Night,UNSC,Third Party Studio F,20,Small,2026-07,2026-12,S14,4000,0,35000,Prospective,Unscripted game show
